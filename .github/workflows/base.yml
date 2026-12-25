@@ -1,0 +1,22 @@
+name: Fundacao
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  database:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm env:init
+      - run: pnpm check
+      - run: docker compose -f docker-compose.prod.yml config -q
+      - run: pnpm db:up
+      - run: pnpm db:migrate
+      - run: pnpm db:test
+      - run: pnpm exec prisma migrate diff --from-config-datasource --to-schema database/schema.prisma --exit-code

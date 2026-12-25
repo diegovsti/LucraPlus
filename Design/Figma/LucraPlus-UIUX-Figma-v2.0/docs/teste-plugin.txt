@@ -1,0 +1,2 @@
+Lucra+ v2: 170 telas mobile, 11 web, 91 componentes, 651 links. Sem avisos.
+{"nodes":4092,"components":91,"reactions":651}

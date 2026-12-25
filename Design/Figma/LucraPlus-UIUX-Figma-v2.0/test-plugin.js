@@ -1,0 +1,7 @@
+// Smoke test using an in-memory approximation of Figma's node API.
+// Run: node test-plugin.js. Does not replace testing in Figma Desktop.
+const assert=require('node:assert/strict');
+let seq=0, nodes=[], reactions=0, components=0;
+function node(type){const n={id:String(++seq),type,name:'',children:[],x:0,y:0,width:100,height:20,fills:[],resize(w,h){assert.ok(w>0&&h>0);this.width=w;this.height=h;},appendChild(child){this.children.push(child);},async setReactionsAsync(r){assert.ok(r[0].actions[0].destinationId);reactions++;},createInstance(){let v=node('INSTANCE');v.children=this.children.map(c=>({...c}));v.width=this.width;v.height=this.height;return v;}};nodes.push(n);return n;}
+global.figma={currentPage:node('PAGE'),createPage:()=>node('PAGE'),setCurrentPageAsync:async p=>{figma.currentPage=p},loadFontAsync:async()=>{},createFrame:()=>node('FRAME'),createRectangle:()=>node('RECTANGLE'),createText:()=>node('TEXT'),createComponent:()=>{components++;return node('COMPONENT')},createNodeFromSvg:()=>node('VECTOR'),createTextStyle:()=>({}),variables:{createVariableCollection:()=>({defaultModeId:'1'}),createVariable:()=>({setValueForMode(){}}),setBoundVariableForPaint:p=>p},viewport:{scrollAndZoomIntoView(){}},closePlugin(msg){console.log(msg);assert.ok(!msg.startsWith('Erro:'));assert.ok(reactions>600);assert.ok(components>20);console.log(JSON.stringify({nodes:nodes.length,components,reactions}));}};
+require('./code.js');

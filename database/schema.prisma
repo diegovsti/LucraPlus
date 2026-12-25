@@ -1,0 +1,70 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../apps/api/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model usuarios {
+  id         String                  @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  email      String                  @unique @db.VarChar(254)
+  senha_hash String?
+  criado_em  DateTime                @default(now()) @db.Timestamptz(3)
+  membros    membros_negocio[]
+  teste      periodos_experimentais?
+}
+
+model negocios {
+  id        String            @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  nome      String            @db.VarChar(150)
+  criado_em DateTime          @default(now()) @db.Timestamptz(3)
+  membros   membros_negocio[]
+  produtos  produtos[]
+  operacoes operacoes_sync[]
+}
+
+model membros_negocio {
+  id_negocio String   @db.Uuid
+  id_usuario String   @db.Uuid
+  papel      String
+  negocio    negocios @relation(fields: [id_negocio], references: [id])
+  usuario    usuarios @relation(fields: [id_usuario], references: [id])
+
+  @@id([id_negocio, id_usuario])
+  @@index([id_usuario])
+}
+
+model periodos_experimentais {
+  id_usuario String   @id @db.Uuid
+  inicio     DateTime @default(now()) @db.Timestamptz(3)
+  fim        DateTime @default(dbgenerated("(now() + '72:00:00'::interval)")) @db.Timestamptz(3)
+  usuario    usuarios @relation(fields: [id_usuario], references: [id])
+}
+
+model produtos {
+  id            String    @db.Uuid
+  id_negocio    String    @db.Uuid
+  nome          String    @db.VarChar(200)
+  custo         Decimal   @db.Decimal(18, 6)
+  versao        Int       @default(1)
+  atualizado_em DateTime  @default(now()) @updatedAt @db.Timestamptz(3)
+  excluido_em   DateTime? @db.Timestamptz(3)
+  negocio       negocios  @relation(fields: [id_negocio], references: [id])
+
+  @@id([id_negocio, id])
+  @@index([id_negocio, atualizado_em, id])
+}
+
+model operacoes_sync {
+  id_negocio        String   @db.Uuid
+  id_operacao       String   @db.Uuid
+  resumo_requisicao String
+  resultado         Json
+  criado_em         DateTime @default(now()) @db.Timestamptz(3)
+  negocio           negocios @relation(fields: [id_negocio], references: [id])
+
+  @@id([id_negocio, id_operacao])
+}
+

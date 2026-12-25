@@ -1,0 +1,5 @@
+{
+  "name": "@lucra/website",
+  "private": true,
+  "type": "module"
+}

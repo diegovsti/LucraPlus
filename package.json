@@ -1,0 +1,25 @@
+{
+  "name": "lucra-plus",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "env:init": "node scripts/env.mjs",
+    "db:up": "docker compose up -d --wait",
+    "db:migrate": "prisma migrate deploy",
+    "db:test": "node --env-file=.env --test database/test.mjs",
+    "build": "tsc -p packages/api-contracts",
+    "check": "pnpm build && prisma validate && prisma generate && node --test scripts/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1",
+    "prisma": "^7.10.1",
+    "typescript": "^6.0.3",
+    "yaml": "^2.9.1"
+  }
+}

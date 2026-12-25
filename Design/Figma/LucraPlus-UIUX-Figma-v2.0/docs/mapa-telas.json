@@ -1,0 +1,1920 @@
+[
+  {
+    "id": "light:splash",
+    "label": "Lucra+",
+    "group": "Acesso",
+    "links": [
+      "light:welcome"
+    ]
+  },
+  {
+    "id": "light:welcome",
+    "label": "Preço certo, lucro real.",
+    "group": "Acesso",
+    "links": [
+      "light:welcome2",
+      "light:login"
+    ]
+  },
+  {
+    "id": "light:welcome2",
+    "label": "Conheça cada custo.",
+    "group": "Acesso",
+    "links": [
+      "light:welcome3",
+      "light:login"
+    ]
+  },
+  {
+    "id": "light:welcome3",
+    "label": "Seu negócio no controle.",
+    "group": "Acesso",
+    "links": [
+      "light:welcome4",
+      "light:login"
+    ]
+  },
+  {
+    "id": "light:welcome4",
+    "label": "Experimente por 3 dias.",
+    "group": "Acesso",
+    "links": [
+      "light:signup",
+      "light:login"
+    ]
+  },
+  {
+    "id": "light:login",
+    "label": "Bem-vindo de volta",
+    "group": "Acesso",
+    "links": [
+      "light:home",
+      "light:forgot",
+      "light:signup",
+      "light:home",
+      "light:home"
+    ]
+  },
+  {
+    "id": "light:signup",
+    "label": "Crie sua conta",
+    "group": "Acesso",
+    "links": [
+      "light:verify",
+      "light:login",
+      "light:home",
+      "light:home"
+    ]
+  },
+  {
+    "id": "light:forgot",
+    "label": "Recuperar senha",
+    "group": "Acesso",
+    "links": [
+      "light:reset",
+      "light:login"
+    ]
+  },
+  {
+    "id": "light:reset",
+    "label": "Nova senha",
+    "group": "Acesso",
+    "links": [
+      "light:login"
+    ]
+  },
+  {
+    "id": "light:verify",
+    "label": "Confirme seu e-mail",
+    "group": "Acesso",
+    "links": [
+      "light:business",
+      "light:verify"
+    ]
+  },
+  {
+    "id": "light:business",
+    "label": "Seu negócio",
+    "group": "Acesso",
+    "links": [
+      "light:trial"
+    ]
+  },
+  {
+    "id": "light:trial",
+    "label": "Seu teste começou",
+    "group": "Assinatura",
+    "links": [
+      "light:trialEnd",
+      "light:home",
+      "light:plans"
+    ]
+  },
+  {
+    "id": "light:home",
+    "label": "Olá, Diego!",
+    "group": "Principal",
+    "links": [
+      "light:notifications",
+      "light:plans",
+      "light:quick",
+      "light:reports",
+      "light:home",
+      "light:calculators",
+      "light:products",
+      "light:sales",
+      "light:more"
+    ]
+  },
+  {
+    "id": "light:calculators",
+    "label": "Calculadoras",
+    "group": "Precificação",
+    "links": [
+      "light:notifications",
+      "light:quick",
+      "light:margin",
+      "light:minimum",
+      "light:advanced",
+      "light:freight",
+      "light:scenarios",
+      "light:discount",
+      "light:market",
+      "light:payment",
+      "light:history",
+      "light:home",
+      "light:calculators",
+      "light:products",
+      "light:sales",
+      "light:more"
+    ]
+  },
+  {
+    "id": "light:quick",
+    "label": "Precificação rápida",
+    "group": "Precificação",
+    "links": [
+      "light:notifications",
+      "light:result",
+      "light:home",
+      "light:calculators",
+      "light:products",
+      "light:sales",
+      "light:more"
+    ]
+  },
+  {
+    "id": "light:margin",
+    "label": "Margem desejada",
+    "group": "Precificação",
+    "links": [
+      "light:notifications",
+      "light:resultMargin",
+      "light:home",
+      "light:calculators",
+      "light:products",
+      "light:sales",
+      "light:more"
+    ]
+  },
+  {
+    "id": "light:minimum",
+    "label": "Preço mínimo",
+    "group": "Precificação",
+    "links": [
+      "light:notifications",
+      "light:resultMinimum",
+      "light:home",
+      "light:calculators",
+      "light:products",
+      "light:sales",
+      "light:more"
+    ]
+  },
+  {
+    "id": "light:advanced",
+    "label": "Precificação avançada",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:advancedResult"
+    ]
+  },
+  {
+    "id": "light:advancedResult",
+    "label": "Resultado avançado",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:history",
+      "light:productNew"
+    ]
+  },
+  {
+    "id": "light:result",
+    "label": "Seu preço de venda",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:history",
+      "light:productNew"
+    ]
+  },
+  {
+    "id": "light:resultMargin",
+    "label": "Resultado por margem",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:history",
+      "light:productNew"
+    ]
+  },
+  {
+    "id": "light:resultMinimum",
+    "label": "Preço de equilíbrio",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:history",
+      "light:productNew"
+    ]
+  },
+  {
+    "id": "light:scenarios",
+    "label": "Comparar cenários",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:result"
+    ]
+  },
+  {
+    "id": "light:discount",
+    "label": "Simular desconto",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:discountResult"
+    ]
+  },
+  {
+    "id": "light:discountResult",
+    "label": "Resultado do desconto",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:history",
+      "light:history"
+    ]
+  },
+  {
+    "id": "light:market",
+    "label": "Marketplaces",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:marketResult"
+    ]
+  },
+  {
+    "id": "light:marketResult",
+    "label": "Resultado por canal",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:history",
+      "light:history"
+    ]
+  },
+  {
+    "id": "light:payment",
+    "label": "Formas de pagamento",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:result",
+      "light:paymentEdit",
+      "light:paymentEdit",
+      "light:paymentEdit",
+      "light:paymentEdit"
+    ]
+  },
+  {
+    "id": "light:paymentEdit",
+    "label": "Perfil de taxas",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:payment"
+    ]
+  },
+  {
+    "id": "light:history",
+    "label": "Histórico de cálculos",
+    "group": "Precificação",
+    "links": [
+      "light:calculators",
+      "light:result",
+      "light:quick",
+      "light:quick"
+    ]
+  },
+  {
+    "id": "light:products",
+    "label": "Produtos",
+    "group": "Produtos",
+    "links": [
+      "light:notifications",
+      "light:productDetail",
+      "light:productDetail",
+      "light:productDetail",
+      "light:productNew",
+      "light:home",
+      "light:calculators",
+      "light:products",
+      "light:sales",
+      "light:more"
+    ]
+  },
+  {
+    "id": "light:productNew",
+    "label": "Novo produto",
+    "group": "Produtos",
+    "links": [
+      "light:products",
+      "light:productDetail"
+    ]
+  },
+  {
+    "id": "light:productDetail",
+    "label": "Liberté 100 ml",
+    "group": "Produtos",
+    "links": [
+      "light:products",
+      "light:quick",
+      "light:productEdit"
+    ]
+  },
+  {
+    "id": "light:productEdit",
+    "label": "Editar produto",
+    "group": "Produtos",
+    "links": [
+      "light:products",
+      "light:productDetail"
+    ]
+  },
+  {
+    "id": "light:categories",
+    "label": "Categorias",
+    "group": "Produtos",
+    "links": [
+      "light:products",
+      "light:products",
+      "light:products",
+      "light:products",
+      "light:categoryNew"
+    ]
+  },
+  {
+    "id": "light:categoryNew",
+    "label": "Nova categoria",
+    "group": "Produtos",
+    "links": [
+      "light:products",
+      "light:categories"
+    ]
+  },
+  {
+    "id": "light:suppliers",
+    "label": "Fornecedores",
+    "group": "Compras",
+    "links": [
+      "light:more",
+      "light:purchases",
+      "light:purchases",
+      "light:supplierNew"
+    ]
+  },
+  {
+    "id": "light:supplierNew",
+    "label": "Novo fornecedor",
+    "group": "Compras",
+    "links": [
+      "light:more",
+      "light:suppliers"
+    ]
+  },
+  {
+    "id": "light:customers",
+    "label": "Clientes",
+    "group": "Vendas",
+    "links": [
+      "light:sales",
+      "light:sales",
+      "light:sales",
+      "light:customerNew"
+    ]
+  },
+  {
+    "id": "light:customerNew",
+    "label": "Novo cliente",
+    "group": "Vendas",
+    "links": [
+      "light:sales",
+      "light:customers"
+    ]
+  },
+  {
+    "id": "light:purchases",
+    "label": "Compras",
+    "group": "Compras",
+    "links": [
+      "light:more",
+      "light:purchaseReview",
+      "light:purchaseReview",
+      "light:purchaseNew"
+    ]
+  },
+  {
+    "id": "light:purchaseNew",
+    "label": "Nova compra",
+    "group": "Compras",
+    "links": [
+      "light:more",
+      "light:freight"
+    ]
+  },
+  {
+    "id": "light:freight",
+    "label": "Rateio de frete",
+    "group": "Compras",
+    "links": [
+      "light:more",
+      "light:purchaseReview"
+    ]
+  },
+  {
+    "id": "light:purchaseReview",
+    "label": "Revisar compra",
+    "group": "Compras",
+    "links": [
+      "light:more",
+      "light:inventory"
+    ]
+  },
+  {
+    "id": "light:inventory",
+    "label": "Estoque",
+    "group": "Estoque",
+    "links": [
+      "light:more",
+      "light:productDetail",
+      "light:productDetail",
+      "light:productDetail",
+      "light:stockEdit"
+    ]
+  },
+  {
+    "id": "light:stockEdit",
+    "label": "Ajuste de estoque",
+    "group": "Estoque",
+    "links": [
+      "light:more",
+      "light:movements"
+    ]
+  },
+  {
+    "id": "light:movements",
+    "label": "Movimentações",
+    "group": "Estoque",
+    "links": [
+      "light:more",
+      "light:purchaseReview",
+      "light:saleDetail",
+      "light:stockEdit",
+      "light:inventory"
+    ]
+  },
+  {
+    "id": "light:sales",
+    "label": "Vendas",
+    "group": "Vendas",
+    "links": [
+      "light:notifications",
+      "light:saleDetail",
+      "light:saleDetail",
+      "light:saleNew",
+      "light:home",
+      "light:calculators",
+      "light:products",
+      "light:sales",
+      "light:more"
+    ]
+  },
+  {
+    "id": "light:saleNew",
+    "label": "Nova venda",
+    "group": "Vendas",
+    "links": [
+      "light:sales",
+      "light:saleReview"
+    ]
+  },
+  {
+    "id": "light:saleReview",
+    "label": "Revisar venda",
+    "group": "Vendas",
+    "links": [
+      "light:sales",
+      "light:saleDetail"
+    ]
+  },
+  {
+    "id": "light:saleDetail",
+    "label": "Venda #001",
+    "group": "Vendas",
+    "links": [
+      "light:sales",
+      "light:returns",
+      "light:sales"
+    ]
+  },
+  {
+    "id": "light:returns",
+    "label": "Devolução",
+    "group": "Vendas",
+    "links": [
+      "light:sales",
+      "light:sales"
+    ]
+  },
+  {
+    "id": "light:expenses",
+    "label": "Despesas",
+    "group": "Financeiro",
+    "links": [
+      "light:more",
+      "light:expenseNew",
+      "light:expenseNew",
+      "light:expenseNew",
+      "light:expenseNew"
+    ]
+  },
+  {
+    "id": "light:expenseNew",
+    "label": "Nova despesa",
+    "group": "Financeiro",
+    "links": [
+      "light:more",
+      "light:expenses"
+    ]
+  },
+  {
+    "id": "light:receivables",
+    "label": "Contas a receber",
+    "group": "Financeiro",
+    "links": [
+      "light:more",
+      "light:receipt",
+      "light:receipt",
+      "light:receipt"
+    ]
+  },
+  {
+    "id": "light:receipt",
+    "label": "Recebimento",
+    "group": "Financeiro",
+    "links": [
+      "light:more",
+      "light:receivables"
+    ]
+  },
+  {
+    "id": "light:goals",
+    "label": "Metas financeiras",
+    "group": "Financeiro",
+    "links": [
+      "light:more",
+      "light:breakeven",
+      "light:goalNew"
+    ]
+  },
+  {
+    "id": "light:goalNew",
+    "label": "Nova meta",
+    "group": "Financeiro",
+    "links": [
+      "light:more",
+      "light:goals"
+    ]
+  },
+  {
+    "id": "light:breakeven",
+    "label": "Ponto de equilíbrio",
+    "group": "Financeiro",
+    "links": [
+      "light:more",
+      "light:breakevenResult"
+    ]
+  },
+  {
+    "id": "light:breakevenResult",
+    "label": "Equilíbrio mensal",
+    "group": "Financeiro",
+    "links": [
+      "light:more",
+      "light:goals"
+    ]
+  },
+  {
+    "id": "light:reports",
+    "label": "Relatórios",
+    "group": "Financeiro",
+    "links": [
+      "light:more",
+      "light:sales",
+      "light:expenses",
+      "light:export"
+    ]
+  },
+  {
+    "id": "light:export",
+    "label": "Exportar relatório",
+    "group": "Financeiro",
+    "links": [
+      "light:more",
+      "light:reportDone",
+      "light:reportDone",
+      "light:reportDone"
+    ]
+  },
+  {
+    "id": "light:reportDone",
+    "label": "Relatório pronto",
+    "group": "Financeiro",
+    "links": [
+      "light:reports"
+    ]
+  },
+  {
+    "id": "light:more",
+    "label": "Mais",
+    "group": "Principal",
+    "links": [
+      "light:notifications",
+      "light:purchases",
+      "light:inventory",
+      "light:expenses",
+      "light:receivables",
+      "light:goals",
+      "light:reports",
+      "light:suppliers",
+      "light:customers",
+      "light:categories",
+      "light:settings",
+      "light:home",
+      "light:calculators",
+      "light:products",
+      "light:sales",
+      "light:more"
+    ]
+  },
+  {
+    "id": "light:settings",
+    "label": "Configurações",
+    "group": "Configurações",
+    "links": [
+      "light:more",
+      "light:profile",
+      "light:business",
+      "light:appearance",
+      "light:notifications",
+      "light:sync",
+      "light:security",
+      "light:subscription",
+      "light:privacy",
+      "light:login"
+    ]
+  },
+  {
+    "id": "light:profile",
+    "label": "Meu perfil",
+    "group": "Configurações",
+    "links": [
+      "light:more",
+      "light:settings"
+    ]
+  },
+  {
+    "id": "light:appearance",
+    "label": "Aparência",
+    "group": "Configurações",
+    "links": [
+      "light:more",
+      "light:home",
+      "dark:home",
+      "light:settings"
+    ]
+  },
+  {
+    "id": "light:notifications",
+    "label": "Notificações",
+    "group": "Configurações",
+    "links": [
+      "light:more",
+      "light:settings"
+    ]
+  },
+  {
+    "id": "light:sync",
+    "label": "Sincronização",
+    "group": "Configurações",
+    "links": [
+      "light:more",
+      "light:settings"
+    ]
+  },
+  {
+    "id": "light:security",
+    "label": "Segurança",
+    "group": "Configurações",
+    "links": [
+      "light:more",
+      "light:reset",
+      "light:devices",
+      "light:notifications"
+    ]
+  },
+  {
+    "id": "light:devices",
+    "label": "Dispositivos",
+    "group": "Configurações",
+    "links": [
+      "light:more",
+      "light:security",
+      "light:security"
+    ]
+  },
+  {
+    "id": "light:privacy",
+    "label": "Privacidade",
+    "group": "Configurações",
+    "links": [
+      "light:more",
+      "light:export",
+      "light:deleteAccount"
+    ]
+  },
+  {
+    "id": "light:deleteAccount",
+    "label": "Excluir conta",
+    "group": "Configurações",
+    "links": [
+      "light:privacy"
+    ]
+  },
+  {
+    "id": "light:trialEnd",
+    "label": "Seu teste terminou",
+    "group": "Assinatura",
+    "links": [
+      "light:plans",
+      "light:home"
+    ]
+  },
+  {
+    "id": "light:plans",
+    "label": "Escolha seu plano",
+    "group": "Assinatura",
+    "links": [
+      "light:storePayment",
+      "light:storePayment",
+      "light:storePayment",
+      "light:restore"
+    ]
+  },
+  {
+    "id": "light:storePayment",
+    "label": "Contratar assinatura",
+    "group": "Assinatura",
+    "links": [
+      "light:paymentPending",
+      "light:paymentFailed",
+      "light:subActive",
+      "light:restore"
+    ]
+  },
+  {
+    "id": "light:restore",
+    "label": "Restaurar compras",
+    "group": "Assinatura",
+    "links": [
+      "light:plans"
+    ]
+  },
+  {
+    "id": "light:subActive",
+    "label": "Assinatura ativa",
+    "group": "Assinatura",
+    "links": [
+      "light:home"
+    ]
+  },
+  {
+    "id": "light:subscription",
+    "label": "Minha assinatura",
+    "group": "Assinatura",
+    "links": [
+      "light:subscription",
+      "light:plans",
+      "light:cancelSub",
+      "light:storePayment"
+    ]
+  },
+  {
+    "id": "light:offline",
+    "label": "Você está offline",
+    "group": "Estados",
+    "links": [
+      "light:home"
+    ]
+  },
+  {
+    "id": "light:empty",
+    "label": "Nenhum produto ainda",
+    "group": "Estados",
+    "links": [
+      "light:productNew"
+    ]
+  },
+  {
+    "id": "light:error",
+    "label": "Não foi possível concluir",
+    "group": "Estados",
+    "links": [
+      "light:sync"
+    ]
+  },
+  {
+    "id": "light:paymentPending",
+    "label": "Pagamento pendente",
+    "group": "Assinatura",
+    "links": [
+      "light:subscription",
+      "light:plans"
+    ]
+  },
+  {
+    "id": "light:paymentFailed",
+    "label": "Pagamento não confirmado",
+    "group": "Assinatura",
+    "links": [
+      "light:storePayment",
+      "light:plans"
+    ]
+  },
+  {
+    "id": "light:cancelSub",
+    "label": "Cancelar assinatura",
+    "group": "Assinatura",
+    "links": [
+      "light:subscription"
+    ]
+  },
+  {
+    "id": "dark:splash",
+    "label": "Lucra+",
+    "group": "Acesso",
+    "links": [
+      "dark:welcome"
+    ]
+  },
+  {
+    "id": "dark:welcome",
+    "label": "Preço certo, lucro real.",
+    "group": "Acesso",
+    "links": [
+      "dark:welcome2",
+      "dark:login"
+    ]
+  },
+  {
+    "id": "dark:welcome2",
+    "label": "Conheça cada custo.",
+    "group": "Acesso",
+    "links": [
+      "dark:welcome3",
+      "dark:login"
+    ]
+  },
+  {
+    "id": "dark:welcome3",
+    "label": "Seu negócio no controle.",
+    "group": "Acesso",
+    "links": [
+      "dark:welcome4",
+      "dark:login"
+    ]
+  },
+  {
+    "id": "dark:welcome4",
+    "label": "Experimente por 3 dias.",
+    "group": "Acesso",
+    "links": [
+      "dark:signup",
+      "dark:login"
+    ]
+  },
+  {
+    "id": "dark:login",
+    "label": "Bem-vindo de volta",
+    "group": "Acesso",
+    "links": [
+      "dark:home",
+      "dark:forgot",
+      "dark:signup",
+      "dark:home",
+      "dark:home"
+    ]
+  },
+  {
+    "id": "dark:signup",
+    "label": "Crie sua conta",
+    "group": "Acesso",
+    "links": [
+      "dark:verify",
+      "dark:login",
+      "dark:home",
+      "dark:home"
+    ]
+  },
+  {
+    "id": "dark:forgot",
+    "label": "Recuperar senha",
+    "group": "Acesso",
+    "links": [
+      "dark:reset",
+      "dark:login"
+    ]
+  },
+  {
+    "id": "dark:reset",
+    "label": "Nova senha",
+    "group": "Acesso",
+    "links": [
+      "dark:login"
+    ]
+  },
+  {
+    "id": "dark:verify",
+    "label": "Confirme seu e-mail",
+    "group": "Acesso",
+    "links": [
+      "dark:business",
+      "dark:verify"
+    ]
+  },
+  {
+    "id": "dark:business",
+    "label": "Seu negócio",
+    "group": "Acesso",
+    "links": [
+      "dark:trial"
+    ]
+  },
+  {
+    "id": "dark:trial",
+    "label": "Seu teste começou",
+    "group": "Assinatura",
+    "links": [
+      "dark:trialEnd",
+      "dark:home",
+      "dark:plans"
+    ]
+  },
+  {
+    "id": "dark:home",
+    "label": "Olá, Diego!",
+    "group": "Principal",
+    "links": [
+      "dark:notifications",
+      "dark:plans",
+      "dark:quick",
+      "dark:reports",
+      "dark:home",
+      "dark:calculators",
+      "dark:products",
+      "dark:sales",
+      "dark:more"
+    ]
+  },
+  {
+    "id": "dark:calculators",
+    "label": "Calculadoras",
+    "group": "Precificação",
+    "links": [
+      "dark:notifications",
+      "dark:quick",
+      "dark:margin",
+      "dark:minimum",
+      "dark:advanced",
+      "dark:freight",
+      "dark:scenarios",
+      "dark:discount",
+      "dark:market",
+      "dark:payment",
+      "dark:history",
+      "dark:home",
+      "dark:calculators",
+      "dark:products",
+      "dark:sales",
+      "dark:more"
+    ]
+  },
+  {
+    "id": "dark:quick",
+    "label": "Precificação rápida",
+    "group": "Precificação",
+    "links": [
+      "dark:notifications",
+      "dark:result",
+      "dark:home",
+      "dark:calculators",
+      "dark:products",
+      "dark:sales",
+      "dark:more"
+    ]
+  },
+  {
+    "id": "dark:margin",
+    "label": "Margem desejada",
+    "group": "Precificação",
+    "links": [
+      "dark:notifications",
+      "dark:resultMargin",
+      "dark:home",
+      "dark:calculators",
+      "dark:products",
+      "dark:sales",
+      "dark:more"
+    ]
+  },
+  {
+    "id": "dark:minimum",
+    "label": "Preço mínimo",
+    "group": "Precificação",
+    "links": [
+      "dark:notifications",
+      "dark:resultMinimum",
+      "dark:home",
+      "dark:calculators",
+      "dark:products",
+      "dark:sales",
+      "dark:more"
+    ]
+  },
+  {
+    "id": "dark:advanced",
+    "label": "Precificação avançada",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:advancedResult"
+    ]
+  },
+  {
+    "id": "dark:advancedResult",
+    "label": "Resultado avançado",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:history",
+      "dark:productNew"
+    ]
+  },
+  {
+    "id": "dark:result",
+    "label": "Seu preço de venda",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:history",
+      "dark:productNew"
+    ]
+  },
+  {
+    "id": "dark:resultMargin",
+    "label": "Resultado por margem",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:history",
+      "dark:productNew"
+    ]
+  },
+  {
+    "id": "dark:resultMinimum",
+    "label": "Preço de equilíbrio",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:history",
+      "dark:productNew"
+    ]
+  },
+  {
+    "id": "dark:scenarios",
+    "label": "Comparar cenários",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:result"
+    ]
+  },
+  {
+    "id": "dark:discount",
+    "label": "Simular desconto",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:discountResult"
+    ]
+  },
+  {
+    "id": "dark:discountResult",
+    "label": "Resultado do desconto",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:history",
+      "dark:history"
+    ]
+  },
+  {
+    "id": "dark:market",
+    "label": "Marketplaces",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:marketResult"
+    ]
+  },
+  {
+    "id": "dark:marketResult",
+    "label": "Resultado por canal",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:history",
+      "dark:history"
+    ]
+  },
+  {
+    "id": "dark:payment",
+    "label": "Formas de pagamento",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:result",
+      "dark:paymentEdit",
+      "dark:paymentEdit",
+      "dark:paymentEdit",
+      "dark:paymentEdit"
+    ]
+  },
+  {
+    "id": "dark:paymentEdit",
+    "label": "Perfil de taxas",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:payment"
+    ]
+  },
+  {
+    "id": "dark:history",
+    "label": "Histórico de cálculos",
+    "group": "Precificação",
+    "links": [
+      "dark:calculators",
+      "dark:result",
+      "dark:quick",
+      "dark:quick"
+    ]
+  },
+  {
+    "id": "dark:products",
+    "label": "Produtos",
+    "group": "Produtos",
+    "links": [
+      "dark:notifications",
+      "dark:productDetail",
+      "dark:productDetail",
+      "dark:productDetail",
+      "dark:productNew",
+      "dark:home",
+      "dark:calculators",
+      "dark:products",
+      "dark:sales",
+      "dark:more"
+    ]
+  },
+  {
+    "id": "dark:productNew",
+    "label": "Novo produto",
+    "group": "Produtos",
+    "links": [
+      "dark:products",
+      "dark:productDetail"
+    ]
+  },
+  {
+    "id": "dark:productDetail",
+    "label": "Liberté 100 ml",
+    "group": "Produtos",
+    "links": [
+      "dark:products",
+      "dark:quick",
+      "dark:productEdit"
+    ]
+  },
+  {
+    "id": "dark:productEdit",
+    "label": "Editar produto",
+    "group": "Produtos",
+    "links": [
+      "dark:products",
+      "dark:productDetail"
+    ]
+  },
+  {
+    "id": "dark:categories",
+    "label": "Categorias",
+    "group": "Produtos",
+    "links": [
+      "dark:products",
+      "dark:products",
+      "dark:products",
+      "dark:products",
+      "dark:categoryNew"
+    ]
+  },
+  {
+    "id": "dark:categoryNew",
+    "label": "Nova categoria",
+    "group": "Produtos",
+    "links": [
+      "dark:products",
+      "dark:categories"
+    ]
+  },
+  {
+    "id": "dark:suppliers",
+    "label": "Fornecedores",
+    "group": "Compras",
+    "links": [
+      "dark:more",
+      "dark:purchases",
+      "dark:purchases",
+      "dark:supplierNew"
+    ]
+  },
+  {
+    "id": "dark:supplierNew",
+    "label": "Novo fornecedor",
+    "group": "Compras",
+    "links": [
+      "dark:more",
+      "dark:suppliers"
+    ]
+  },
+  {
+    "id": "dark:customers",
+    "label": "Clientes",
+    "group": "Vendas",
+    "links": [
+      "dark:sales",
+      "dark:sales",
+      "dark:sales",
+      "dark:customerNew"
+    ]
+  },
+  {
+    "id": "dark:customerNew",
+    "label": "Novo cliente",
+    "group": "Vendas",
+    "links": [
+      "dark:sales",
+      "dark:customers"
+    ]
+  },
+  {
+    "id": "dark:purchases",
+    "label": "Compras",
+    "group": "Compras",
+    "links": [
+      "dark:more",
+      "dark:purchaseReview",
+      "dark:purchaseReview",
+      "dark:purchaseNew"
+    ]
+  },
+  {
+    "id": "dark:purchaseNew",
+    "label": "Nova compra",
+    "group": "Compras",
+    "links": [
+      "dark:more",
+      "dark:freight"
+    ]
+  },
+  {
+    "id": "dark:freight",
+    "label": "Rateio de frete",
+    "group": "Compras",
+    "links": [
+      "dark:more",
+      "dark:purchaseReview"
+    ]
+  },
+  {
+    "id": "dark:purchaseReview",
+    "label": "Revisar compra",
+    "group": "Compras",
+    "links": [
+      "dark:more",
+      "dark:inventory"
+    ]
+  },
+  {
+    "id": "dark:inventory",
+    "label": "Estoque",
+    "group": "Estoque",
+    "links": [
+      "dark:more",
+      "dark:productDetail",
+      "dark:productDetail",
+      "dark:productDetail",
+      "dark:stockEdit"
+    ]
+  },
+  {
+    "id": "dark:stockEdit",
+    "label": "Ajuste de estoque",
+    "group": "Estoque",
+    "links": [
+      "dark:more",
+      "dark:movements"
+    ]
+  },
+  {
+    "id": "dark:movements",
+    "label": "Movimentações",
+    "group": "Estoque",
+    "links": [
+      "dark:more",
+      "dark:purchaseReview",
+      "dark:saleDetail",
+      "dark:stockEdit",
+      "dark:inventory"
+    ]
+  },
+  {
+    "id": "dark:sales",
+    "label": "Vendas",
+    "group": "Vendas",
+    "links": [
+      "dark:notifications",
+      "dark:saleDetail",
+      "dark:saleDetail",
+      "dark:saleNew",
+      "dark:home",
+      "dark:calculators",
+      "dark:products",
+      "dark:sales",
+      "dark:more"
+    ]
+  },
+  {
+    "id": "dark:saleNew",
+    "label": "Nova venda",
+    "group": "Vendas",
+    "links": [
+      "dark:sales",
+      "dark:saleReview"
+    ]
+  },
+  {
+    "id": "dark:saleReview",
+    "label": "Revisar venda",
+    "group": "Vendas",
+    "links": [
+      "dark:sales",
+      "dark:saleDetail"
+    ]
+  },
+  {
+    "id": "dark:saleDetail",
+    "label": "Venda #001",
+    "group": "Vendas",
+    "links": [
+      "dark:sales",
+      "dark:returns",
+      "dark:sales"
+    ]
+  },
+  {
+    "id": "dark:returns",
+    "label": "Devolução",
+    "group": "Vendas",
+    "links": [
+      "dark:sales",
+      "dark:sales"
+    ]
+  },
+  {
+    "id": "dark:expenses",
+    "label": "Despesas",
+    "group": "Financeiro",
+    "links": [
+      "dark:more",
+      "dark:expenseNew",
+      "dark:expenseNew",
+      "dark:expenseNew",
+      "dark:expenseNew"
+    ]
+  },
+  {
+    "id": "dark:expenseNew",
+    "label": "Nova despesa",
+    "group": "Financeiro",
+    "links": [
+      "dark:more",
+      "dark:expenses"
+    ]
+  },
+  {
+    "id": "dark:receivables",
+    "label": "Contas a receber",
+    "group": "Financeiro",
+    "links": [
+      "dark:more",
+      "dark:receipt",
+      "dark:receipt",
+      "dark:receipt"
+    ]
+  },
+  {
+    "id": "dark:receipt",
+    "label": "Recebimento",
+    "group": "Financeiro",
+    "links": [
+      "dark:more",
+      "dark:receivables"
+    ]
+  },
+  {
+    "id": "dark:goals",
+    "label": "Metas financeiras",
+    "group": "Financeiro",
+    "links": [
+      "dark:more",
+      "dark:breakeven",
+      "dark:goalNew"
+    ]
+  },
+  {
+    "id": "dark:goalNew",
+    "label": "Nova meta",
+    "group": "Financeiro",
+    "links": [
+      "dark:more",
+      "dark:goals"
+    ]
+  },
+  {
+    "id": "dark:breakeven",
+    "label": "Ponto de equilíbrio",
+    "group": "Financeiro",
+    "links": [
+      "dark:more",
+      "dark:breakevenResult"
+    ]
+  },
+  {
+    "id": "dark:breakevenResult",
+    "label": "Equilíbrio mensal",
+    "group": "Financeiro",
+    "links": [
+      "dark:more",
+      "dark:goals"
+    ]
+  },
+  {
+    "id": "dark:reports",
+    "label": "Relatórios",
+    "group": "Financeiro",
+    "links": [
+      "dark:more",
+      "dark:sales",
+      "dark:expenses",
+      "dark:export"
+    ]
+  },
+  {
+    "id": "dark:export",
+    "label": "Exportar relatório",
+    "group": "Financeiro",
+    "links": [
+      "dark:more",
+      "dark:reportDone",
+      "dark:reportDone",
+      "dark:reportDone"
+    ]
+  },
+  {
+    "id": "dark:reportDone",
+    "label": "Relatório pronto",
+    "group": "Financeiro",
+    "links": [
+      "dark:reports"
+    ]
+  },
+  {
+    "id": "dark:more",
+    "label": "Mais",
+    "group": "Principal",
+    "links": [
+      "dark:notifications",
+      "dark:purchases",
+      "dark:inventory",
+      "dark:expenses",
+      "dark:receivables",
+      "dark:goals",
+      "dark:reports",
+      "dark:suppliers",
+      "dark:customers",
+      "dark:categories",
+      "dark:settings",
+      "dark:home",
+      "dark:calculators",
+      "dark:products",
+      "dark:sales",
+      "dark:more"
+    ]
+  },
+  {
+    "id": "dark:settings",
+    "label": "Configurações",
+    "group": "Configurações",
+    "links": [
+      "dark:more",
+      "dark:profile",
+      "dark:business",
+      "dark:appearance",
+      "dark:notifications",
+      "dark:sync",
+      "dark:security",
+      "dark:subscription",
+      "dark:privacy",
+      "dark:login"
+    ]
+  },
+  {
+    "id": "dark:profile",
+    "label": "Meu perfil",
+    "group": "Configurações",
+    "links": [
+      "dark:more",
+      "dark:settings"
+    ]
+  },
+  {
+    "id": "dark:appearance",
+    "label": "Aparência",
+    "group": "Configurações",
+    "links": [
+      "dark:more",
+      "light:home",
+      "dark:home",
+      "dark:settings"
+    ]
+  },
+  {
+    "id": "dark:notifications",
+    "label": "Notificações",
+    "group": "Configurações",
+    "links": [
+      "dark:more",
+      "dark:settings"
+    ]
+  },
+  {
+    "id": "dark:sync",
+    "label": "Sincronização",
+    "group": "Configurações",
+    "links": [
+      "dark:more",
+      "dark:settings"
+    ]
+  },
+  {
+    "id": "dark:security",
+    "label": "Segurança",
+    "group": "Configurações",
+    "links": [
+      "dark:more",
+      "dark:reset",
+      "dark:devices",
+      "dark:notifications"
+    ]
+  },
+  {
+    "id": "dark:devices",
+    "label": "Dispositivos",
+    "group": "Configurações",
+    "links": [
+      "dark:more",
+      "dark:security",
+      "dark:security"
+    ]
+  },
+  {
+    "id": "dark:privacy",
+    "label": "Privacidade",
+    "group": "Configurações",
+    "links": [
+      "dark:more",
+      "dark:export",
+      "dark:deleteAccount"
+    ]
+  },
+  {
+    "id": "dark:deleteAccount",
+    "label": "Excluir conta",
+    "group": "Configurações",
+    "links": [
+      "dark:privacy"
+    ]
+  },
+  {
+    "id": "dark:trialEnd",
+    "label": "Seu teste terminou",
+    "group": "Assinatura",
+    "links": [
+      "dark:plans",
+      "dark:home"
+    ]
+  },
+  {
+    "id": "dark:plans",
+    "label": "Escolha seu plano",
+    "group": "Assinatura",
+    "links": [
+      "dark:storePayment",
+      "dark:storePayment",
+      "dark:storePayment",
+      "dark:restore"
+    ]
+  },
+  {
+    "id": "dark:storePayment",
+    "label": "Contratar assinatura",
+    "group": "Assinatura",
+    "links": [
+      "dark:paymentPending",
+      "dark:paymentFailed",
+      "dark:subActive",
+      "dark:restore"
+    ]
+  },
+  {
+    "id": "dark:restore",
+    "label": "Restaurar compras",
+    "group": "Assinatura",
+    "links": [
+      "dark:plans"
+    ]
+  },
+  {
+    "id": "dark:subActive",
+    "label": "Assinatura ativa",
+    "group": "Assinatura",
+    "links": [
+      "dark:home"
+    ]
+  },
+  {
+    "id": "dark:subscription",
+    "label": "Minha assinatura",
+    "group": "Assinatura",
+    "links": [
+      "dark:subscription",
+      "dark:plans",
+      "dark:cancelSub",
+      "dark:storePayment"
+    ]
+  },
+  {
+    "id": "dark:offline",
+    "label": "Você está offline",
+    "group": "Estados",
+    "links": [
+      "dark:home"
+    ]
+  },
+  {
+    "id": "dark:empty",
+    "label": "Nenhum produto ainda",
+    "group": "Estados",
+    "links": [
+      "dark:productNew"
+    ]
+  },
+  {
+    "id": "dark:error",
+    "label": "Não foi possível concluir",
+    "group": "Estados",
+    "links": [
+      "dark:sync"
+    ]
+  },
+  {
+    "id": "dark:paymentPending",
+    "label": "Pagamento pendente",
+    "group": "Assinatura",
+    "links": [
+      "dark:subscription",
+      "dark:plans"
+    ]
+  },
+  {
+    "id": "dark:paymentFailed",
+    "label": "Pagamento não confirmado",
+    "group": "Assinatura",
+    "links": [
+      "dark:storePayment",
+      "dark:plans"
+    ]
+  },
+  {
+    "id": "dark:cancelSub",
+    "label": "Cancelar assinatura",
+    "group": "Assinatura",
+    "links": [
+      "dark:subscription"
+    ]
+  },
+  {
+    "id": "web:adminDash",
+    "label": "Visão geral",
+    "group": "Admin",
+    "links": [
+      "web:adminDash",
+      "web:adminUsers",
+      "web:adminSubs",
+      "web:adminBilling",
+      "web:adminPlans",
+      "web:adminWebhooks",
+      "web:adminConfig",
+      "web:adminSubs"
+    ]
+  },
+  {
+    "id": "web:adminUsers",
+    "label": "Usuários",
+    "group": "Admin",
+    "links": [
+      "web:adminDash",
+      "web:adminUsers",
+      "web:adminSubs",
+      "web:adminBilling",
+      "web:adminPlans",
+      "web:adminWebhooks",
+      "web:adminConfig",
+      "web:adminDash",
+      "web:adminDash"
+    ]
+  },
+  {
+    "id": "web:adminSubs",
+    "label": "Assinaturas",
+    "group": "Admin",
+    "links": [
+      "web:adminDash",
+      "web:adminUsers",
+      "web:adminSubs",
+      "web:adminBilling",
+      "web:adminPlans",
+      "web:adminWebhooks",
+      "web:adminConfig",
+      "web:adminDash",
+      "web:adminDash"
+    ]
+  },
+  {
+    "id": "web:adminBilling",
+    "label": "Cobranças e conciliação",
+    "group": "Admin",
+    "links": [
+      "web:adminDash",
+      "web:adminUsers",
+      "web:adminSubs",
+      "web:adminBilling",
+      "web:adminPlans",
+      "web:adminWebhooks",
+      "web:adminConfig",
+      "web:adminDash",
+      "web:adminDash"
+    ]
+  },
+  {
+    "id": "web:adminPlans",
+    "label": "Planos e promoções",
+    "group": "Admin",
+    "links": [
+      "web:adminDash",
+      "web:adminUsers",
+      "web:adminSubs",
+      "web:adminBilling",
+      "web:adminPlans",
+      "web:adminWebhooks",
+      "web:adminConfig",
+      "web:adminDash",
+      "web:adminDash"
+    ]
+  },
+  {
+    "id": "web:adminWebhooks",
+    "label": "Webhooks e monitoramento",
+    "group": "Admin",
+    "links": [
+      "web:adminDash",
+      "web:adminUsers",
+      "web:adminSubs",
+      "web:adminBilling",
+      "web:adminPlans",
+      "web:adminWebhooks",
+      "web:adminConfig",
+      "web:adminDash",
+      "web:adminDash"
+    ]
+  },
+  {
+    "id": "web:adminConfig",
+    "label": "Configurações",
+    "group": "Admin",
+    "links": [
+      "web:adminDash",
+      "web:adminUsers",
+      "web:adminSubs",
+      "web:adminBilling",
+      "web:adminPlans",
+      "web:adminWebhooks",
+      "web:adminConfig",
+      "web:adminDash",
+      "web:adminDash"
+    ]
+  },
+  {
+    "id": "web:portal",
+    "label": "Minha assinatura",
+    "group": "Portal / Site",
+    "links": [
+      "web:portal",
+      "web:checkout"
+    ]
+  },
+  {
+    "id": "web:checkout",
+    "label": "Checkout seguro",
+    "group": "Portal / Site",
+    "links": [
+      "web:portal",
+      "web:paid",
+      "web:paid",
+      "web:paid",
+      "web:paid"
+    ]
+  },
+  {
+    "id": "web:paid",
+    "label": "Pagamento confirmado",
+    "group": "Portal / Site",
+    "links": [
+      "web:portal",
+      "web:portal"
+    ]
+  },
+  {
+    "id": "web:landing",
+    "label": "Venda melhor. Lucre mais.",
+    "group": "Portal / Site",
+    "links": [
+      "web:portal",
+      "web:portal"
+    ]
+  }
+]
